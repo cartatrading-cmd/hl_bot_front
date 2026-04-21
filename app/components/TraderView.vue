@@ -11,7 +11,7 @@ const emit = defineEmits<{ goToPage: [page: number] }>()
 const fmt = (n: number, d = 2) => n.toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d })
 const fmtUsd = (n: number) => (n >= 0 ? '' : '-') + Math.abs(n).toLocaleString('fr-FR', { style: 'currency', currency: 'USD', maximumFractionDigits: 2 })
 const fmtPct = (n: number) => (n >= 0 ? '+' : '') + fmt(n) + ' %'
-const fmtTime = (ms: number) => new Date(ms).toLocaleString('fr-FR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })
+const fmtTime = (ms: number) => new Date(ms).toLocaleString('fr-FR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' })
 const pnlClass = (n: number) => n >= 0 ? 'text-green-400' : 'text-red-400'
 
 function sideBadge(side: string) {

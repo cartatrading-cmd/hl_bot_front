@@ -13,7 +13,7 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     public: {
-      apiBase: 'http://localhost:8000/api',
+      apiBase: 'http://localhost:8000/api', // surchargé par NUXT_PUBLIC_API_BASE en prod
       reverbKey: 'hl_bot_key',
       reverbHost: 'localhost',
       reverbPort: '8080',
